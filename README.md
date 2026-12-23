@@ -8,7 +8,7 @@ Simulation code, results and audit data for a study of what happens to survival 
 
 **Simulation.** A treatment cohort (60 patients in the reference setting) is compared with an external control cohort (180 patients) or with a 12-month survival benchmark. Median survival is 9 months, as in recurrent glioblastoma. Patients can stop treatment during the first 12 months. Stopping can mark a poorer prognosis that was already present (`link`), and mortality can change after stopping (`psi`). A proportion of patients who stop are lost to survival follow-up (`cond_loss`). The estimand follows the treatment-policy strategy of ICH E9(R1).
 
-**Audit.** Reporting of toxicity-related treatment stops and survival follow-up in 80 phase II trials in adults with high-grade glioma (2015 to 2025), with registry records for 65 trials and posted protocols for 20.
+**Audit.** Reporting of toxicity-related treatment stops and survival follow-up in 80 phase II trials in adults with high-grade glioma (2015 to 2025), with registry records for 67 trials and posted protocols for 20.
 
 ## Main results
 
