@@ -1,0 +1,8 @@
+variable,item,rule
+stop_category,Toxicity-related stop,"No count identified; No toxicity-related stop (a count of zero, or reasons for every stop with none due to toxicity); Component stopped (one drug or modality of a combination); Complete regimen stopped. Counts in narrative cases without a total are not used."
+report_followup,Survival follow-up policy in the report,"Stated for all patients or after stopping: the report or its supplement says that survival follow-up continued after treatment stopped, or that all patients were followed for survival. Conditional: limited to patients with progression, or to patients who agreed to follow-up. Not stated: no such statement found."
+status_unknown_n,Patients with unknown vital status in the whole cohort,"Derived when the report, or a registry participant flow that counts deaths, accounts for every patient as dead, alive or lost. Lost or withdrawn from the study without later status counts as unknown. All reasons for loss are included."
+status_after_toxicity_stop,Vital status after a toxicity-related stop,"Documented when deaths or survival can be linked to the patients who stopped for toxicity, or when the whole cohort including them is accounted for."
+censored_at_toxicity_stop,Premature censoring,Documented when the report states that survival was censored at the time of a toxicity-related stop.
+protocol_followup,Survival follow-up in the posted protocol,Yes: applies to patients who stop treatment for toxicity. After progression only; Response-evaluable patients only; Not identified.
+protocol_horizon,End of planned survival follow-up,As worded in the protocol.

@@ -1,0 +1,183 @@
+group,level,item,n,denominator,percent,lower,upper
+All,All trials,Toxicity-related stop count reported,40,80,50.0,39.3,60.7
+All,All trials,No count identified,40,80,50.0,39.3,60.7
+All,All trials,No toxicity-related stop,11,80,13.8,7.9,23.0
+All,All trials,Component stopped,9,80,11.2,6.0,20.0
+All,All trials,Complete regimen stopped,20,80,25.0,16.8,35.5
+All,All trials,Report: survival follow-up stated for all patients or after stopping,8,80,10.0,5.2,18.5
+All,All trials,Report: conditional statement,3,80,3.8,1.3,10.5
+All,All trials,Vital status of the whole cohort derivable,24,80,30.0,21.1,40.8
+All,All trials,Among trials with a toxicity stop: vital status after the stop documented,3,29,10.3,3.6,26.4
+All,All trials,Among trials with a toxicity stop: censoring at the stop documented,1,29,3.4,0.6,17.2
+All,All trials,Protocol posted,20,80,25.0,16.8,35.5
+All,All trials,Protocol: survival follow-up applies after a toxicity stop,16,20,80.0,58.4,91.9
+All,All trials,"Same trials, report: follow-up stated",2,20,10.0,2.8,30.1
+Search,Systematic search only,Toxicity-related stop count reported,37,76,48.7,37.8,59.7
+Search,Systematic search only,No count identified,39,76,51.3,40.3,62.2
+Search,Systematic search only,No toxicity-related stop,9,76,11.8,6.4,21.0
+Search,Systematic search only,Component stopped,9,76,11.8,6.4,21.0
+Search,Systematic search only,Complete regimen stopped,19,76,25.0,16.6,35.8
+Search,Systematic search only,Report: survival follow-up stated for all patients or after stopping,7,76,9.2,4.5,17.8
+Search,Systematic search only,Report: conditional statement,2,76,2.6,0.7,9.1
+Search,Systematic search only,Vital status of the whole cohort derivable,23,76,30.3,21.1,41.3
+Search,Systematic search only,Among trials with a toxicity stop: vital status after the stop documented,3,28,10.7,3.7,27.2
+Search,Systematic search only,Among trials with a toxicity stop: censoring at the stop documented,1,28,3.6,0.6,17.7
+Search,Systematic search only,Protocol posted,17,76,22.4,14.5,32.9
+Search,Systematic search only,Protocol: survival follow-up applies after a toxicity stop,13,17,76.5,52.7,90.4
+Search,Systematic search only,"Same trials, report: follow-up stated",1,17,5.9,1.0,27.0
+setting,Both,Toxicity-related stop count reported,2,4,50.0,15.0,85.0
+setting,Both,No count identified,2,4,50.0,15.0,85.0
+setting,Both,No toxicity-related stop,2,4,50.0,15.0,85.0
+setting,Both,Component stopped,0,4,0.0,0.0,49.0
+setting,Both,Complete regimen stopped,0,4,0.0,0.0,49.0
+setting,Both,Report: survival follow-up stated for all patients or after stopping,0,4,0.0,0.0,49.0
+setting,Both,Report: conditional statement,0,4,0.0,0.0,49.0
+setting,Both,Vital status of the whole cohort derivable,2,4,50.0,15.0,85.0
+setting,Both,Among trials with a toxicity stop: vital status after the stop documented,0,0,,,
+setting,Both,Among trials with a toxicity stop: censoring at the stop documented,0,0,,,
+setting,Both,Protocol posted,2,4,50.0,15.0,85.0
+setting,Both,Protocol: survival follow-up applies after a toxicity stop,1,2,50.0,9.5,90.5
+setting,Both,"Same trials, report: follow-up stated",0,2,0.0,0.0,65.8
+setting,Newly diagnosed,Toxicity-related stop count reported,13,34,38.2,23.9,55.0
+setting,Newly diagnosed,No count identified,21,34,61.8,45.0,76.1
+setting,Newly diagnosed,No toxicity-related stop,3,34,8.8,3.0,23.0
+setting,Newly diagnosed,Component stopped,7,34,20.6,10.3,36.8
+setting,Newly diagnosed,Complete regimen stopped,3,34,8.8,3.0,23.0
+setting,Newly diagnosed,Report: survival follow-up stated for all patients or after stopping,4,34,11.8,4.7,26.6
+setting,Newly diagnosed,Report: conditional statement,2,34,5.9,1.6,19.1
+setting,Newly diagnosed,Vital status of the whole cohort derivable,8,34,23.5,12.4,40.0
+setting,Newly diagnosed,Among trials with a toxicity stop: vital status after the stop documented,1,10,10.0,1.8,40.4
+setting,Newly diagnosed,Among trials with a toxicity stop: censoring at the stop documented,0,10,0.0,0.0,27.8
+setting,Newly diagnosed,Protocol posted,7,34,20.6,10.3,36.8
+setting,Newly diagnosed,Protocol: survival follow-up applies after a toxicity stop,6,7,85.7,48.7,97.4
+setting,Newly diagnosed,"Same trials, report: follow-up stated",1,7,14.3,2.6,51.3
+setting,Recurrent,Toxicity-related stop count reported,25,42,59.5,44.5,73.0
+setting,Recurrent,No count identified,17,42,40.5,27.0,55.5
+setting,Recurrent,No toxicity-related stop,6,42,14.3,6.7,27.8
+setting,Recurrent,Component stopped,2,42,4.8,1.3,15.8
+setting,Recurrent,Complete regimen stopped,17,42,40.5,27.0,55.5
+setting,Recurrent,Report: survival follow-up stated for all patients or after stopping,4,42,9.5,3.8,22.1
+setting,Recurrent,Report: conditional statement,1,42,2.4,0.4,12.3
+setting,Recurrent,Vital status of the whole cohort derivable,14,42,33.3,21.0,48.4
+setting,Recurrent,Among trials with a toxicity stop: vital status after the stop documented,2,19,10.5,2.9,31.4
+setting,Recurrent,Among trials with a toxicity stop: censoring at the stop documented,1,19,5.3,0.9,24.6
+setting,Recurrent,Protocol posted,11,42,26.2,15.3,41.1
+setting,Recurrent,Protocol: survival follow-up applies after a toxicity stop,9,11,81.8,52.3,94.9
+setting,Recurrent,"Same trials, report: follow-up stated",1,11,9.1,1.6,37.7
+modality,Cytotoxic chemotherapy,Toxicity-related stop count reported,4,9,44.4,18.9,73.3
+modality,Cytotoxic chemotherapy,No count identified,5,9,55.6,26.7,81.1
+modality,Cytotoxic chemotherapy,No toxicity-related stop,1,9,11.1,2.0,43.5
+modality,Cytotoxic chemotherapy,Component stopped,1,9,11.1,2.0,43.5
+modality,Cytotoxic chemotherapy,Complete regimen stopped,2,9,22.2,6.3,54.7
+modality,Cytotoxic chemotherapy,Report: survival follow-up stated for all patients or after stopping,0,9,0.0,-0.0,29.9
+modality,Cytotoxic chemotherapy,Report: conditional statement,0,9,0.0,-0.0,29.9
+modality,Cytotoxic chemotherapy,Vital status of the whole cohort derivable,3,9,33.3,12.1,64.6
+modality,Cytotoxic chemotherapy,Among trials with a toxicity stop: vital status after the stop documented,0,3,0.0,0.0,56.1
+modality,Cytotoxic chemotherapy,Among trials with a toxicity stop: censoring at the stop documented,1,3,33.3,6.1,79.2
+modality,Cytotoxic chemotherapy,Protocol posted,2,9,22.2,6.3,54.7
+modality,Cytotoxic chemotherapy,Protocol: survival follow-up applies after a toxicity stop,2,2,100.0,34.2,100.0
+modality,Cytotoxic chemotherapy,"Same trials, report: follow-up stated",0,2,0.0,0.0,65.8
+modality,"Immunotherapy, cell or viral therapy",Toxicity-related stop count reported,8,14,57.1,32.6,78.6
+modality,"Immunotherapy, cell or viral therapy",No count identified,6,14,42.9,21.4,67.4
+modality,"Immunotherapy, cell or viral therapy",No toxicity-related stop,3,14,21.4,7.6,47.6
+modality,"Immunotherapy, cell or viral therapy",Component stopped,1,14,7.1,1.3,31.5
+modality,"Immunotherapy, cell or viral therapy",Complete regimen stopped,4,14,28.6,11.7,54.6
+modality,"Immunotherapy, cell or viral therapy",Report: survival follow-up stated for all patients or after stopping,2,14,14.3,4.0,39.9
+modality,"Immunotherapy, cell or viral therapy",Report: conditional statement,2,14,14.3,4.0,39.9
+modality,"Immunotherapy, cell or viral therapy",Vital status of the whole cohort derivable,5,14,35.7,16.3,61.2
+modality,"Immunotherapy, cell or viral therapy",Among trials with a toxicity stop: vital status after the stop documented,1,5,20.0,3.6,62.4
+modality,"Immunotherapy, cell or viral therapy",Among trials with a toxicity stop: censoring at the stop documented,0,5,0.0,0.0,43.4
+modality,"Immunotherapy, cell or viral therapy",Protocol posted,4,14,28.6,11.7,54.6
+modality,"Immunotherapy, cell or viral therapy",Protocol: survival follow-up applies after a toxicity stop,3,4,75.0,30.1,95.4
+modality,"Immunotherapy, cell or viral therapy","Same trials, report: follow-up stated",0,4,0.0,0.0,49.0
+modality,Radiotherapy or local treatment,Toxicity-related stop count reported,1,9,11.1,2.0,43.5
+modality,Radiotherapy or local treatment,No count identified,8,9,88.9,56.5,98.0
+modality,Radiotherapy or local treatment,No toxicity-related stop,1,9,11.1,2.0,43.5
+modality,Radiotherapy or local treatment,Component stopped,0,9,0.0,-0.0,29.9
+modality,Radiotherapy or local treatment,Complete regimen stopped,0,9,0.0,-0.0,29.9
+modality,Radiotherapy or local treatment,Report: survival follow-up stated for all patients or after stopping,1,9,11.1,2.0,43.5
+modality,Radiotherapy or local treatment,Report: conditional statement,0,9,0.0,-0.0,29.9
+modality,Radiotherapy or local treatment,Vital status of the whole cohort derivable,4,9,44.4,18.9,73.3
+modality,Radiotherapy or local treatment,Among trials with a toxicity stop: vital status after the stop documented,0,0,,,
+modality,Radiotherapy or local treatment,Among trials with a toxicity stop: censoring at the stop documented,0,0,,,
+modality,Radiotherapy or local treatment,Protocol posted,3,9,33.3,12.1,64.6
+modality,Radiotherapy or local treatment,Protocol: survival follow-up applies after a toxicity stop,3,3,100.0,43.9,100.0
+modality,Radiotherapy or local treatment,"Same trials, report: follow-up stated",0,3,0.0,0.0,56.1
+modality,Repurposed drug,Toxicity-related stop count reported,4,6,66.7,30.0,90.3
+modality,Repurposed drug,No count identified,2,6,33.3,9.7,70.0
+modality,Repurposed drug,No toxicity-related stop,1,6,16.7,3.0,56.4
+modality,Repurposed drug,Component stopped,1,6,16.7,3.0,56.4
+modality,Repurposed drug,Complete regimen stopped,2,6,33.3,9.7,70.0
+modality,Repurposed drug,Report: survival follow-up stated for all patients or after stopping,0,6,0.0,0.0,39.0
+modality,Repurposed drug,Report: conditional statement,0,6,0.0,0.0,39.0
+modality,Repurposed drug,Vital status of the whole cohort derivable,0,6,0.0,0.0,39.0
+modality,Repurposed drug,Among trials with a toxicity stop: vital status after the stop documented,0,3,0.0,0.0,56.1
+modality,Repurposed drug,Among trials with a toxicity stop: censoring at the stop documented,0,3,0.0,0.0,56.1
+modality,Repurposed drug,Protocol posted,1,6,16.7,3.0,56.4
+modality,Repurposed drug,Protocol: survival follow-up applies after a toxicity stop,1,1,100.0,20.7,100.0
+modality,Repurposed drug,"Same trials, report: follow-up stated",0,1,0.0,0.0,79.3
+modality,Targeted or antiangiogenic agent,Toxicity-related stop count reported,23,42,54.8,39.9,68.8
+modality,Targeted or antiangiogenic agent,No count identified,19,42,45.2,31.2,60.1
+modality,Targeted or antiangiogenic agent,No toxicity-related stop,5,42,11.9,5.2,25.0
+modality,Targeted or antiangiogenic agent,Component stopped,6,42,14.3,6.7,27.8
+modality,Targeted or antiangiogenic agent,Complete regimen stopped,12,42,28.6,17.2,43.6
+modality,Targeted or antiangiogenic agent,Report: survival follow-up stated for all patients or after stopping,5,42,11.9,5.2,25.0
+modality,Targeted or antiangiogenic agent,Report: conditional statement,1,42,2.4,0.4,12.3
+modality,Targeted or antiangiogenic agent,Vital status of the whole cohort derivable,12,42,28.6,17.2,43.6
+modality,Targeted or antiangiogenic agent,Among trials with a toxicity stop: vital status after the stop documented,2,18,11.1,3.1,32.8
+modality,Targeted or antiangiogenic agent,Among trials with a toxicity stop: censoring at the stop documented,0,18,0.0,-0.0,17.6
+modality,Targeted or antiangiogenic agent,Protocol posted,10,42,23.8,13.5,38.5
+modality,Targeted or antiangiogenic agent,Protocol: survival follow-up applies after a toxicity stop,7,10,70.0,39.7,89.2
+modality,Targeted or antiangiogenic agent,"Same trials, report: follow-up stated",2,10,20.0,5.7,51.0
+period,2015-2019,Toxicity-related stop count reported,19,34,55.9,39.5,71.1
+period,2015-2019,No count identified,15,34,44.1,28.9,60.5
+period,2015-2019,No toxicity-related stop,4,34,11.8,4.7,26.6
+period,2015-2019,Component stopped,4,34,11.8,4.7,26.6
+period,2015-2019,Complete regimen stopped,11,34,32.4,19.1,49.2
+period,2015-2019,Report: survival follow-up stated for all patients or after stopping,2,34,5.9,1.6,19.1
+period,2015-2019,Report: conditional statement,1,34,2.9,0.5,14.9
+period,2015-2019,Vital status of the whole cohort derivable,9,34,26.5,14.6,43.1
+period,2015-2019,Among trials with a toxicity stop: vital status after the stop documented,0,15,0.0,0.0,20.4
+period,2015-2019,Among trials with a toxicity stop: censoring at the stop documented,1,15,6.7,1.2,29.8
+period,2015-2019,Protocol posted,6,34,17.6,8.3,33.5
+period,2015-2019,Protocol: survival follow-up applies after a toxicity stop,5,6,83.3,43.6,97.0
+period,2015-2019,"Same trials, report: follow-up stated",1,6,16.7,3.0,56.4
+period,2020-2025,Toxicity-related stop count reported,21,46,45.7,32.2,59.8
+period,2020-2025,No count identified,25,46,54.3,40.2,67.8
+period,2020-2025,No toxicity-related stop,7,46,15.2,7.6,28.2
+period,2020-2025,Component stopped,5,46,10.9,4.7,23.0
+period,2020-2025,Complete regimen stopped,9,46,19.6,10.7,33.2
+period,2020-2025,Report: survival follow-up stated for all patients or after stopping,6,46,13.0,6.1,25.7
+period,2020-2025,Report: conditional statement,2,46,4.3,1.2,14.5
+period,2020-2025,Vital status of the whole cohort derivable,15,46,32.6,20.9,47.0
+period,2020-2025,Among trials with a toxicity stop: vital status after the stop documented,3,14,21.4,7.6,47.6
+period,2020-2025,Among trials with a toxicity stop: censoring at the stop documented,0,14,0.0,-0.0,21.5
+period,2020-2025,Protocol posted,14,46,30.4,19.1,44.8
+period,2020-2025,Protocol: survival follow-up applies after a toxicity stop,11,14,78.6,52.4,92.4
+period,2020-2025,"Same trials, report: follow-up stated",1,14,7.1,1.3,31.5
+histology,Glioblastoma only,Toxicity-related stop count reported,32,65,49.2,37.5,61.1
+histology,Glioblastoma only,No count identified,33,65,50.8,38.9,62.5
+histology,Glioblastoma only,No toxicity-related stop,8,65,12.3,6.4,22.5
+histology,Glioblastoma only,Component stopped,8,65,12.3,6.4,22.5
+histology,Glioblastoma only,Complete regimen stopped,16,65,24.6,15.8,36.3
+histology,Glioblastoma only,Report: survival follow-up stated for all patients or after stopping,5,65,7.7,3.3,16.8
+histology,Glioblastoma only,Report: conditional statement,2,65,3.1,0.8,10.5
+histology,Glioblastoma only,Vital status of the whole cohort derivable,19,65,29.2,19.6,41.2
+histology,Glioblastoma only,Among trials with a toxicity stop: vital status after the stop documented,2,24,8.3,2.3,25.8
+histology,Glioblastoma only,Among trials with a toxicity stop: censoring at the stop documented,0,24,0.0,0.0,13.8
+histology,Glioblastoma only,Protocol posted,17,65,26.2,17.0,38.0
+histology,Glioblastoma only,Protocol: survival follow-up applies after a toxicity stop,14,17,82.4,59.0,93.8
+histology,Glioblastoma only,"Same trials, report: follow-up stated",1,17,5.9,1.0,27.0
+histology,"High-grade glioma, mixed",Toxicity-related stop count reported,8,15,53.3,30.1,75.2
+histology,"High-grade glioma, mixed",No count identified,7,15,46.7,24.8,69.9
+histology,"High-grade glioma, mixed",No toxicity-related stop,3,15,20.0,7.0,45.2
+histology,"High-grade glioma, mixed",Component stopped,1,15,6.7,1.2,29.8
+histology,"High-grade glioma, mixed",Complete regimen stopped,4,15,26.7,10.9,52.0
+histology,"High-grade glioma, mixed",Report: survival follow-up stated for all patients or after stopping,3,15,20.0,7.0,45.2
+histology,"High-grade glioma, mixed",Report: conditional statement,1,15,6.7,1.2,29.8
+histology,"High-grade glioma, mixed",Vital status of the whole cohort derivable,5,15,33.3,15.2,58.3
+histology,"High-grade glioma, mixed",Among trials with a toxicity stop: vital status after the stop documented,1,5,20.0,3.6,62.4
+histology,"High-grade glioma, mixed",Among trials with a toxicity stop: censoring at the stop documented,1,5,20.0,3.6,62.4
+histology,"High-grade glioma, mixed",Protocol posted,3,15,20.0,7.0,45.2
+histology,"High-grade glioma, mixed",Protocol: survival follow-up applies after a toxicity stop,2,3,66.7,20.8,93.9
+histology,"High-grade glioma, mixed","Same trials, report: follow-up stated",1,3,33.3,6.1,79.2

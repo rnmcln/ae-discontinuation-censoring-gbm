@@ -1,0 +1,7 @@
+trial_id,first_author,item,previous,revised,basis,source_text
+T22,Guo,Toxicity-related stop count,blank / blank / unclear,0 / 29 / regimen,Reasons for stopping are listed for all premature stops; none is toxicity (two stops have undefined reasons),No patients were withdrawn from the study due to ... unacceptable adverse events
+T27,Kalpathy-Cramer,Toxicity-related stop count,blank / blank / unclear,2 / 10 / regimen,"All 10 patients accounted for: 2 off study for toxicity, 8 for progression",Two patients were taken off study for toxicity and 8 patients were taken off study for PD.
+T37,Lee,Toxicity-related stop count,blank / blank / unclear,1 / 15 / regimen,Registry participant flow confirms 1 adverse event among 15,One patient was taken off study due to unacceptable toxicity
+T71,Weathers,Toxicity-related stop count,blank / blank / not identified,0 / 20 / regimen,Table 1 gives the reason off study for all 20 patients; none is toxicity,"Reason off study (Table 1): CO, PD, physician decision, only two infusions available"
+T52,Picca,Vital status after a toxicity-related stop,not identified,Documented,3 toxicity stops; all 13 patients deceased,
+T69,Vaz-Salgado,Vital status after a toxicity-related stop,not identified,Documented,13 toxicity stops; 58 died and 16 alive among 74,

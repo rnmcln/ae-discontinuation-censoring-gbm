@@ -1,0 +1,214 @@
+trial_id,nct_id,period,kind,category,n
+A01,NCT01975701,Overall Study,milestone,STARTED,26
+A01,NCT01975701,Overall Study,milestone,COMPLETED,1
+A01,NCT01975701,Overall Study,milestone,NOT COMPLETED,25
+A01,NCT01975701,Overall Study,not completed,Lost to Follow-up,1
+A01,NCT01975701,Overall Study,not completed,Death,23
+A01,NCT01975701,Overall Study,not completed,Physician Decision,1
+A02,NCT02525692,Overall Study,milestone,STARTED,84
+A02,NCT02525692,Overall Study,milestone,COMPLETED,0
+A02,NCT02525692,Overall Study,milestone,NOT COMPLETED,84
+A02,NCT02525692,Overall Study,not completed,Withdrawal by Subject,8
+A02,NCT02525692,Overall Study,not completed,Death,70
+A02,NCT02525692,Overall Study,not completed,Lost to Follow-up,6
+A03,NCT01331291,Overall Study,milestone,STARTED,11
+A03,NCT01331291,Overall Study,milestone,COMPLETED,0
+A03,NCT01331291,Overall Study,milestone,NOT COMPLETED,11
+A03,NCT01331291,Overall Study,not completed,Lack of Efficacy,10
+A03,NCT01331291,Overall Study,not completed,Death,1
+A04,NCT02034110,Overall Study,milestone,STARTED,206
+A04,NCT02034110,Overall Study,milestone,Primary Analysis Cohort,108
+A04,NCT02034110,Overall Study,milestone,Expansion Cohort,98
+A04,NCT02034110,Overall Study,milestone,COMPLETED,111
+A04,NCT02034110,Overall Study,milestone,NOT COMPLETED,95
+A04,NCT02034110,Overall Study,not completed,Physician Decision,3
+A04,NCT02034110,Overall Study,not completed,Lost to Follow-up,3
+A04,NCT02034110,Overall Study,not completed,Withdrawal by Subject,26
+A04,NCT02034110,Overall Study,not completed,Study closed by sponsor,63
+T1,NCT01113398,Overall Study,milestone,STARTED,36
+T1,NCT01113398,Overall Study,milestone,COMPLETED,36
+T1,NCT01113398,Overall Study,milestone,NOT COMPLETED,0
+T12,NCT02342379,Overall Study,milestone,STARTED,35
+T12,NCT02342379,Overall Study,milestone,COMPLETED,35
+T12,NCT02342379,Overall Study,milestone,NOT COMPLETED,0
+T19,NCT00731731,Overall Study,milestone,STARTED,125
+T19,NCT00731731,Overall Study,milestone,COMPLETED,122
+T19,NCT00731731,Overall Study,milestone,NOT COMPLETED,3
+T19,NCT00731731,Overall Study,not completed,Protocol Violation,1
+T19,NCT00731731,Overall Study,not completed,Cancel prior to treatment,2
+T2,NCT02455557,Overall Study,milestone,STARTED,66
+T2,NCT02455557,Overall Study,milestone,COMPLETED,64
+T2,NCT02455557,Overall Study,milestone,NOT COMPLETED,2
+T2,NCT02455557,Overall Study,not completed,Withdrawal by Subject,2
+T20,NCT01738646,Overall Study,milestone,STARTED,40
+T20,NCT01738646,Overall Study,milestone,COMPLETED,38
+T20,NCT01738646,Overall Study,milestone,NOT COMPLETED,2
+T20,NCT01738646,Overall Study,not completed,Still Receiving Treatment,2
+T23,NCT03034135,Overall Study,milestone,STARTED,23
+T23,NCT03034135,Overall Study,milestone,COMPLETED,21
+T23,NCT03034135,Overall Study,milestone,NOT COMPLETED,2
+T23,NCT03034135,Overall Study,not completed,Withdrawal by Subject,2
+T26,NCT00590954,Overall Study,milestone,STARTED,32
+T26,NCT00590954,Overall Study,milestone,COMPLETED,30
+T26,NCT00590954,Overall Study,milestone,NOT COMPLETED,2
+T26,NCT00590954,Overall Study,not completed,Inevaluable,2
+T27,NCT01846871,Overall Study,milestone,STARTED,10
+T27,NCT01846871,Overall Study,milestone,COMPLETED,10
+T27,NCT01846871,Overall Study,milestone,NOT COMPLETED,0
+T3,NCT01564914,Overall Study,milestone,STARTED,22
+T3,NCT01564914,Overall Study,milestone,COMPLETED,22
+T3,NCT01564914,Overall Study,milestone,NOT COMPLETED,0
+T30,NCT02805179,Overall Study,milestone,STARTED,26
+T30,NCT02805179,Overall Study,milestone,Eligible Patients That Started Dose-intensified Chemo-radiation,23
+T30,NCT02805179,Overall Study,milestone,"Subset of Participants, Boosted to Both High B-value Diffusion and Perfusion",13
+T30,NCT02805179,Overall Study,milestone,COMPLETED,23
+T30,NCT02805179,Overall Study,milestone,NOT COMPLETED,3
+T32,NCT00998010,Overall Study,milestone,STARTED,24
+T32,NCT00998010,Overall Study,milestone,COMPLETED,24
+T32,NCT00998010,Overall Study,milestone,NOT COMPLETED,0
+T33,NCT00302159,Overall Study,milestone,STARTED,43
+T33,NCT00302159,Overall Study,milestone,COMPLETED,41
+T33,NCT00302159,Overall Study,milestone,NOT COMPLETED,2
+T33,NCT00302159,Overall Study,not completed,pt declined before treatment started,1
+T33,NCT00302159,Overall Study,not completed,pt started Avastin,1
+T35,NCT00423735,Overall Study,milestone,STARTED,64
+T35,NCT00423735,Overall Study,milestone,COMPLETED,50
+T35,NCT00423735,Overall Study,milestone,NOT COMPLETED,14
+T35,NCT00423735,Overall Study,not completed,Ineligible / No protocol treatment,14
+T36,NCT01986348,Overall Study,milestone,STARTED,76
+T36,NCT01986348,Overall Study,milestone,COMPLETED,0
+T36,NCT01986348,Overall Study,milestone,NOT COMPLETED,76
+T36,NCT01986348,Overall Study,not completed,Death,61
+T36,NCT01986348,Overall Study,not completed,Lost to Follow-up,2
+T36,NCT01986348,Overall Study,not completed,Physician Decision,1
+T36,NCT01986348,Overall Study,not completed,Progressive Disease,2
+T36,NCT01986348,Overall Study,not completed,Withdrawal by Participant,4
+T36,NCT01986348,Overall Study,not completed,Study Terminated by Sponsor,3
+T36,NCT01986348,Overall Study,not completed,Other-unspecified,3
+T37,NCT02478164,Overall Study,milestone,STARTED,15
+T37,NCT02478164,Overall Study,milestone,COMPLETED,0
+T37,NCT02478164,Overall Study,milestone,NOT COMPLETED,15
+T37,NCT02478164,Overall Study,not completed,Lack of Efficacy,13
+T37,NCT02478164,Overall Study,not completed,Adverse Event,1
+T37,NCT02478164,Overall Study,not completed,Withdrawal by Subject,1
+T39,NCT00553150,Overall Study,milestone,STARTED,122
+T39,NCT00553150,Overall Study,milestone,COMPLETED,118
+T39,NCT00553150,Overall Study,milestone,NOT COMPLETED,4
+T39,NCT00553150,Overall Study,not completed,Withdrawal by Subject,2
+T39,NCT00553150,Overall Study,not completed,Protocol Violation,1
+T39,NCT00553150,Overall Study,not completed,Ineligible,1
+T4,NCT02395692,Overall Study,milestone,STARTED,19
+T4,NCT02395692,Overall Study,milestone,COMPLETED,19
+T4,NCT02395692,Overall Study,milestone,NOT COMPLETED,0
+T42,NCT01663012,Overall Study,milestone,STARTED,20
+T42,NCT01663012,Overall Study,milestone,COMPLETED,20
+T42,NCT01663012,Overall Study,milestone,NOT COMPLETED,0
+T48,NCT01122901,Overall Study,milestone,STARTED,47
+T48,NCT01122901,Overall Study,milestone,COMPLETED,47
+T48,NCT01122901,Overall Study,milestone,NOT COMPLETED,0
+T49,NCT00979017,Overall Study,milestone,STARTED,41
+T49,NCT00979017,Overall Study,milestone,COMPLETED,41
+T49,NCT00979017,Overall Study,milestone,NOT COMPLETED,0
+T50,NCT00939991,Overall Study,milestone,STARTED,48
+T50,NCT00939991,Overall Study,milestone,COMPLETED,48
+T50,NCT00939991,Overall Study,milestone,NOT COMPLETED,0
+T51,NCT01268566,Overall Study,milestone,STARTED,56
+T51,NCT01268566,Overall Study,milestone,COMPLETED,13
+T51,NCT01268566,Overall Study,milestone,NOT COMPLETED,43
+T51,NCT01268566,Overall Study,not completed,Lost to Follow-up,1
+T51,NCT01268566,Overall Study,not completed,Withdrawal by Subject,12
+T51,NCT01268566,Overall Study,not completed,Death,30
+T54,NCT01140568,Overall Study,milestone,STARTED,38
+T54,NCT01140568,Overall Study,milestone,Screen Fail,4
+T54,NCT01140568,Overall Study,milestone,Treated With Study Drug,34
+T54,NCT01140568,Overall Study,milestone,COMPLETED,2
+T54,NCT01140568,Overall Study,milestone,NOT COMPLETED,36
+T54,NCT01140568,Overall Study,not completed,disease progression,31
+T54,NCT01140568,Overall Study,not completed,Withdrawal by Subject,1
+T54,NCT01140568,Overall Study,not completed,Screen Fail,4
+T55,NCT03150862,Overall Study,milestone,STARTED,116
+T55,NCT03150862,Overall Study,milestone,COMPLETED,0
+T55,NCT03150862,Overall Study,milestone,NOT COMPLETED,116
+T55,NCT03150862,Overall Study,not completed,Death,83
+T55,NCT03150862,Overall Study,not completed,Withdrawal by Subject,11
+T55,NCT03150862,Overall Study,not completed,Lost to Follow-up,3
+T55,NCT03150862,Overall Study,not completed,Sponsor's decision,15
+T55,NCT03150862,Overall Study,not completed,Change in Methylation status,1
+T55,NCT03150862,Overall Study,not completed,Roll over in to Long Term Extension,1
+T55,NCT03150862,Overall Study,not completed,Progressive Disease,2
+T56,NCT01259869,Overall Study,milestone,STARTED,34
+T56,NCT01259869,Overall Study,milestone,COMPLETED,33
+T56,NCT01259869,Overall Study,milestone,NOT COMPLETED,1
+T56,NCT01259869,Overall Study,not completed,Duplicated registration,1
+T57,NCT01817751,Overall Study,milestone,STARTED,47
+T57,NCT01817751,Overall Study,milestone,COMPLETED,46
+T57,NCT01817751,Overall Study,milestone,NOT COMPLETED,1
+T57,NCT01817751,Overall Study,not completed,Physician Decision,1
+T59,NCT03797326,Overall Study,milestone,STARTED,611
+T59,NCT03797326,Overall Study,milestone,Treated,602
+T59,NCT03797326,Overall Study,milestone,COMPLETED,0
+T59,NCT03797326,Overall Study,milestone,NOT COMPLETED,611
+T59,NCT03797326,Overall Study,not completed,Lost to Follow-up,2
+T59,NCT03797326,Overall Study,not completed,Withdrawal by Subject,11
+T59,NCT03797326,Overall Study,not completed,Sponsor Decision,23
+T59,NCT03797326,Overall Study,not completed,Death,566
+T59,NCT03797326,Overall Study,not completed,Enrolled in error,9
+T63,NCT01520870,Overall Study,milestone,STARTED,49
+T63,NCT01520870,Overall Study,milestone,COMPLETED,47
+T63,NCT01520870,Overall Study,milestone,NOT COMPLETED,2
+T63,NCT01520870,Overall Study,not completed,Withdrawal by Subject,2
+T64,NCT01753713,Overall Study,milestone,STARTED,33
+T64,NCT01753713,Overall Study,milestone,COMPLETED,33
+T64,NCT01753713,Overall Study,milestone,NOT COMPLETED,0
+T66,NCT01977677,Overall Study,milestone,STARTED,30
+T66,NCT01977677,Overall Study,milestone,COMPLETED,29
+T66,NCT01977677,Overall Study,milestone,NOT COMPLETED,1
+T66,NCT01977677,Overall Study,not completed,Unrelated Adverse Event,1
+T70,NCT03778294,Overall Study,milestone,STARTED,43
+T70,NCT03778294,Overall Study,milestone,COMPLETED,39
+T70,NCT03778294,Overall Study,milestone,NOT COMPLETED,4
+T70,NCT03778294,Overall Study,not completed,Death,1
+T70,NCT03778294,Overall Study,not completed,Issues with insurance,1
+T70,NCT03778294,Overall Study,not completed,disease progression before treatment,2
+T71,NCT02661282,Overall Study,milestone,STARTED,20
+T71,NCT02661282,Overall Study,milestone,COMPLETED,20
+T71,NCT02661282,Overall Study,milestone,NOT COMPLETED,0
+T72,NCT03174197,Overall Study,milestone,STARTED,60
+T72,NCT03174197,Overall Study,milestone,COMPLETED,57
+T72,NCT03174197,Overall Study,milestone,NOT COMPLETED,3
+T72,NCT03174197,Overall Study,not completed,Adverse Event,2
+T72,NCT03174197,Overall Study,not completed,Dose limiting toxicity,1
+T73,NCT00704288,Overall Treatment Period,milestone,STARTED,222
+T73,NCT00704288,Overall Treatment Period,milestone,Naïve,152
+T73,NCT00704288,Overall Treatment Period,milestone,Pre-treated,70
+T73,NCT00704288,Overall Treatment Period,milestone,COMPLETED,0
+T73,NCT00704288,Overall Treatment Period,milestone,NOT COMPLETED,222
+T73,NCT00704288,Overall Treatment Period,not completed,Adverse Event,41
+T73,NCT00704288,Overall Treatment Period,not completed,Death,1
+T73,NCT00704288,Overall Treatment Period,not completed,Physician Decision,2
+T73,NCT00704288,Overall Treatment Period,not completed,Withdrawal by Subject,4
+T73,NCT00704288,Overall Treatment Period,not completed,Disease progression--per Modified MacDonald Criteria (Group A),30
+T73,NCT00704288,Overall Treatment Period,not completed,Disease Progression--Radiologic Progression (Group B and C),118
+T73,NCT00704288,Overall Treatment Period,not completed,Disease Progression--Clinical Deterioration,20
+T73,NCT00704288,Overall Treatment Period,not completed,Roll-over to another study,5
+T73,NCT00704288,Overall Treatment Period,not completed,Other--Subject had intracranial hemorrhage,1
+T73,NCT00704288,Extended Post Treatment Follow Up Period,milestone,STARTED,222
+T73,NCT00704288,Extended Post Treatment Follow Up Period,milestone,COMPLETED,0
+T73,NCT00704288,Extended Post Treatment Follow Up Period,milestone,NOT COMPLETED,222
+T73,NCT00704288,Extended Post Treatment Follow Up Period,not completed,Death,184
+T73,NCT00704288,Extended Post Treatment Follow Up Period,not completed,Lost to Follow-up,3
+T73,NCT00704288,Extended Post Treatment Follow Up Period,not completed,Withdrawal by Subject,4
+T73,NCT00704288,Extended Post Treatment Follow Up Period,not completed,Various reasons,31
+T74,NCT01339052,Overall Study,milestone,STARTED,65
+T74,NCT01339052,Overall Study,milestone,Measurable Disease,51
+T74,NCT01339052,Overall Study,milestone,Evaluable Tumor Sample at Surgery,14
+T74,NCT01339052,Overall Study,milestone,Evaluable Plasma Sample at Surgery,13
+T74,NCT01339052,Overall Study,milestone,COMPLETED,0
+T74,NCT01339052,Overall Study,milestone,NOT COMPLETED,65
+T74,NCT01339052,Overall Study,not completed,Disease progression,59
+T74,NCT01339052,Overall Study,not completed,Adverse Event,2
+T74,NCT01339052,Overall Study,not completed,Withdrawal by Subject,3
+T74,NCT01339052,Overall Study,not completed,Physician Decision,1
+T8,NCT01120639,Overall Study,milestone,STARTED,30
+T8,NCT01120639,Overall Study,milestone,COMPLETED,30
+T8,NCT01120639,Overall Study,milestone,NOT COMPLETED,0

@@ -1,16 +1,9 @@
 """Search PubMed Central for single-arm phase II trials in high-grade glioma and
-extract candidate passages on AE-related discontinuation and survival follow-up
-to support manual coding. Screening decisions are not made here: they were made
-manually for every record and are recorded in review_records.csv; the coded data
-and verbatim evidence are in review_trials.csv and review_evidence.csv.
-NCBI_API_KEY is optional (raises the rate limit). Writes candidates.csv and
-screen_auto.csv; full-text XML files are cached in pmc_xml/. Some articles have
-no body text in the E-utilities XML; these were read on the PubMed Central web
-page (text_source in review_trials.csv). A second source, the PubMed title and
-abstract search in 03_pubmed_denominator.py, identified further records; those
-without full text in PubMed Central were read on the publisher web page or in an
-author manuscript. Figures, image-only tables and supplementary files were read
-for every included report; their status is in review_supplementary_files.csv.
+extract candidate passages on toxicity-related discontinuation and survival
+follow-up. Screening decisions are recorded in search_records.csv; trial-level
+classifications are in audit_trials.csv. NCBI_API_KEY is optional (raises the
+rate limit). Writes candidates.csv and screen_auto.csv; full-text XML files are
+cached in pmc_xml/.
 """
 import json, os, re, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -22,7 +15,7 @@ TERM = ('(glioblastoma[ti] OR "high-grade glioma"[ti] OR gliomas[ti] OR glioma[t
         '("phase II"[ti] OR "phase 2"[ti] OR "phase IIa"[ti] OR "phase Ib/II"[ti] OR "phase I/II"[ti]) AND '
         '("single-arm" OR "single arm" OR "open-label, non-randomised" OR "nonrandomized" OR "non-randomized") '
         'AND "overall survival" AND 2015:2025[pdat]')
-TITLE_FLAG = re.compile(  # flags titles for manual screening; not an exclusion rule
+TITLE_FLAG = re.compile(  # flags titles for screening; not an exclusion rule
    
     r"pediatric|paediatric|child|DIPG|pontine|protocol|randomi[sz]ed|meta-analysis|review|low-grade|low grade|"
     r"retrospective|secondary analysis|post hoc|exploratory analysis|imaging|MRI|biomarker|radiomic|"

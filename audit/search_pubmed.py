@@ -1,7 +1,5 @@
-"""Abstract-level PubMed query, run as a second search source. Records not
-retrieved by the PubMed Central search in 01_search_screen.py were screened
-manually; decisions are in review_records.csv (search_source "PubMed search").
-Writes pubmed_denominator.csv."""
+"""PubMed title and abstract search (second source). Decisions are recorded in
+search_records.csv. Writes search_pubmed_records.csv."""
 import json, os, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 import pandas as pd
@@ -29,9 +27,9 @@ for a in root.findall(".//PubmedArticle"):
     rows.append(dict(pmid=a.findtext(".//PMID"), pmcid=aid.get("pmc", ""), journal=a.findtext(".//ISOAbbreviation"),
                      year=a.findtext(".//JournalIssue/PubDate/Year"), title="".join(a.find(".//ArticleTitle").itertext())))
 d = pd.DataFrame(rows)
-rec = pd.read_csv("review_records.csv", dtype=str)
+rec = pd.read_csv("search_records.csv", dtype=str)
 d["in_pmc_search"] = d.pmid.isin(rec[rec.search_source != "PubMed search"].pmid)
-d.to_csv("pubmed_denominator.csv", index=False)
+d.to_csv("search_pubmed_records.csv", index=False)
 print(f"{len(d)} records; {(d.pmcid != '').sum()} with PubMed Central full text; "
       f"{d.in_pmc_search.sum()} also retrieved by the PubMed Central search")
 print(d[d.pmcid == ""].journal.value_counts().to_string())

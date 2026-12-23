@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Loss of survival follow-up after adverse-event-related treatment discontinuation in single-arm and externally controlled glioblastoma trials: simulation code and review data"
+title: "Incomplete survival follow-up after treatment discontinuation in glioblastoma trials: simulation code and audit data"
 authors:
   - family-names: "Lawson McLean"
     given-names: "Aaron"
     orcid: "https://orcid.org/0000-0001-5528-6905"
     affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
-version: "1.3.1"
+version: "2.0.0"
 doi: "10.5281/zenodo.24534426"
-date-released: "2026-11-25"
+date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/rnmcln/ae-discontinuation-censoring-gbm"
