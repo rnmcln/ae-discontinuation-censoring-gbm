@@ -9,23 +9,23 @@ out <- function(p, n, h) { ggsave(sprintf("figures/%s.pdf", n), p, width = W, he
 A <- read.csv("audit/audit_trials.csv"); S <- read.csv("audit/audit_summary.csv")
 
 ## Figure 1: what reports and protocols document
-g <- function(i, lev = "All trials") S[S$level == lev & S$item == i, ]
-r <- rbind(g("No count identified"), g("No toxicity-related stop"), g("Component stopped"), g("Complete regimen stopped"), g("Report: survival follow-up stated for all patients or after stopping"), g("Vital status of the whole cohort derivable"),
-           g("Among trials with a toxicity stop: vital status after the stop documented"), g("Among trials with a toxicity stop: censoring at the stop documented"))
-r$lab <- c("No count of toxicity stops", "No toxicity stop occurred", "Component stopped", "Complete regimen stopped", "Survival follow-up policy stated", "Vital status of all patients derivable", "Vital status after stop documented", "Censoring at stop documented")
-r$y <- c(10, 9, 8, 7, 5, 4, 2, 1); hd <- data.frame(y = c(11, 6, 3), l = c("Toxicity-related stops (80 trials)", "Survival follow-up (80 trials)", "Trials with at least one toxicity stop (29 trials)"))
+g <- function(i, lev = "All trials") S[S$level == lev & S$item == i, ]; N <- nrow(A); NS <- g("Among trials with a toxicity stop: vital status after the stop documented")$denominator
+r <- rbind(g("No count identified"), g("No toxicity-related stop"), g("Component stopped"), g("Complete regimen stopped"), g("Report: survival follow-up stated for all patients or after stopping"), g("Vital status explicit for the whole analysis population"), g("Vital status inferred from indirect information"),
+           g("Among trials with a toxicity stop: vital status after the stop documented"))
+r$lab <- c("No count of toxicity stops", "No toxicity stop occurred", "Component stopped", "Complete regimen stopped", "Survival follow-up policy stated", "Vital status explicit, all patients", "Vital status inferred only", "Vital status after stop documented")
+r$y <- c(10, 9, 8, 7, 5, 4, 3, 1); hd <- data.frame(y = c(11, 6, 2), l = c(sprintf("Toxicity-related stops (%d trials)", N), sprintf("Survival follow-up (%d trials)", N), sprintf("Trials with at least one toxicity stop (%d trials)", NS)))
 p1 <- ggplot(r, aes(percent, y)) + geom_segment(aes(x = lower, xend = upper, yend = y), linewidth = .4, colour = "grey45") + geom_point(size = 1.7) +
   tx(aes(x = 78, label = sprintf("%d/%d", n, denominator)), hjust = 1) + geom_text(data = hd, aes(x = -72, y = y, label = l), hjust = 0, family = F, size = 2.65, colour = "grey35", inherit.aes = FALSE) +
   tx(aes(x = -70, label = lab), hjust = 0) + scale_x_continuous(breaks = seq(0, 60, 20), limits = c(-72, 79)) + scale_y_continuous(limits = c(.5, 11.4), expand = c(0, 0)) + labs(x = "Trials, % (95% CI)", y = NULL) +
   theme(axis.line.y = element_blank(), axis.ticks.y = element_blank(), axis.text.y = element_blank(), axis.title.x = element_text(hjust = .73), axis.line.x = element_blank()) + annotate("segment", x = 0, xend = 62, y = .5, yend = .5, linewidth = .3)
-q <- data.frame(x = c(1, 2), k = c(g("Protocol: survival follow-up applies after a toxicity stop")$n, g("Same trials, report: follow-up stated")$n)); q <- merge(q, data.frame(i = 1:20)); q$on <- q$i <= q$k
-p2 <- ggplot(q, aes(x + ((i - 1) %% 4 - 1.5) * .12, 5 - (i - 1) %/% 4)) + geom_point(aes(fill = on), shape = 21, size = 3, stroke = .35) + scale_fill_manual(values = c("white", "grey20")) +
-  annotate("text", x = c(1, 2), y = 5.95, label = c("Posted protocol", "Published report"), family = F, size = 2.75) + annotate("text", x = c(1, 2), y = .25, label = c("16/20", "2/20"), family = F, size = 2.75) +
-  scale_x_continuous(limits = c(.6, 2.4)) + scale_y_continuous(limits = c(0, 6.2)) + theme_void(base_family = F) + theme(legend.position = "none", plot.tag = element_text(size = 10), plot.margin = margin(5, 5, 8, 5))
-a <- A[!is.na(A$status_unknown_n), ]; a$l <- 100 * a$status_unknown_n / a$status_cohort_n; a <- a[order(a$l), ]; a$b <- round(a$l); a$k <- ave(a$b, a$b, FUN = seq_along)
-p3 <- ggplot(a, aes(b, k)) + geom_point(size = 1.6, shape = 21, fill = "grey55", stroke = .3) + geom_vline(xintercept = median(a$l), linetype = "22", linewidth = .3) + annotate("text", x = median(a$l) + .7, y = 9.6, label = sprintf("median %.1f%%", median(a$l)), hjust = 0, family = F, size = 2.65) +
-  scale_x_continuous(limits = c(-.8, 25), breaks = seq(0, 25, 5)) + scale_y_continuous(limits = c(.3, 11.5), breaks = c(1, 5, 10)) + labs(x = "Patients with unknown vital status, % of cohort", y = "Trials")
-out(p1 + (p2 / p3 + plot_layout(heights = c(1.15, 1))) + plot_layout(widths = c(1.55, 1)) + plot_annotation(tag_levels = "A"), "Figure_1", 3.9)
+pf <- g("Protocol: survival follow-up applies after a toxicity stop"); q <- data.frame(x = c(1, 2), k = c(pf$n, g("Same trials, report: follow-up stated")$n)); q <- merge(q, data.frame(i = 1:pf$denominator)); q$on <- q$i <= q$k
+p2 <- ggplot(q, aes(x + ((i - 1) %% 7 - 3) * .115, 4 - (i - 1) %/% 7)) + geom_point(aes(fill = on), shape = 21, size = 2.5, stroke = .35) + scale_fill_manual(values = c("white", "grey20")) +
+  annotate("text", x = c(1, 2), y = 4.95, label = c("Posted protocol", "Published report"), family = F, size = 2.75) + annotate("text", x = c(1, 2), y = .25, label = sprintf("%d/%d", c(pf$n, g("Same trials, report: follow-up stated")$n), pf$denominator), family = F, size = 2.75) +
+  scale_x_continuous(limits = c(.55, 2.45)) + scale_y_continuous(limits = c(0, 5.2)) + theme_void(base_family = F) + theme(legend.position = "none", plot.tag = element_text(size = 10), plot.margin = margin(5, 5, 8, 5))
+a <- A[!is.na(A$status_unknown_n), ]; a$l <- 100 * a$status_unknown_n / a$status_cohort_n; a <- a[order(a$l, a$status_class), ]; a$b <- round(a$l); a$k <- ave(a$b, a$b, FUN = seq_along)
+p3 <- ggplot(a, aes(b, k)) + geom_point(aes(fill = status_class), size = 1.25, shape = 21, stroke = .3) + scale_fill_manual(values = c(Explicit = "grey20", Inferred = "white")) + annotate("text", x = 1.3, y = c(8, 22), label = c("explicit (filled)", "inferred (open)"), hjust = 0, family = F, size = 2.65) +
+  scale_x_continuous(limits = c(-.8, 25), breaks = seq(0, 25, 5)) + scale_y_continuous(limits = c(.3, 28.5), breaks = c(1, 10, 20)) + labs(x = "Patients with unknown vital status, % of cohort", y = "Trials")
+out(p1 + (p2 / p3 + plot_layout(heights = c(1, 1.2))) + plot_layout(widths = c(1.55, 1)) + plot_annotation(tag_levels = "A"), "Figure_1", 4.0)
 
 ## Figure 2: sensitivity surface
 z <- read.csv("results/surface_smooth.csv"); z <- z[z$psi >= 1, ]; ps <- sort(unique(z$psi)); lo <- unique(z$lost)
@@ -38,7 +38,7 @@ pan <- function(v, br, lab, ttl, top) { cs <- lapply(br, function(t) { o <- do.c
 rug <- function() ggplot(a, aes(l, 1)) + geom_linerange(aes(ymin = 0, ymax = 1), linewidth = .35, colour = "grey25") + scale_x_continuous(breaks = seq(0, 30, 10), expand = c(0, 0)) + scale_y_continuous(expand = c(0, 0)) + coord_cartesian(xlim = c(0, 35), clip = "off") + labs(x = "Cohort lost, %", y = NULL) + theme(axis.line.y = element_blank(), axis.ticks.y = element_blank(), axis.text.y = element_blank(), plot.margin = margin(0, 8, 2, 4))
 yl <- "Hazard multiplier after stopping"; notop <- theme(axis.text.x = element_blank(), plot.margin = margin(5, 8, 2, 4))
 P <- list(pan("median", c(.5, 1, 2), c("0.5", "1", "2"), "Median survival\noverestimate, months", 4) + labs(y = yl) + notop, pan("s12", c(2, 5, 10), c("2", "5", "10"), "12-month survival\noverestimate, percentage points", 16) + notop, pan("external", c(5, 10, 20), c("5", "10", "20"), "False declaration of benefit\nagainst external control, %", 45) + notop)
-out(P[[1]] + P[[2]] + P[[3]] + rug() + rug() + rug() + plot_layout(ncol = 3, heights = c(1, .09)) + plot_annotation(tag_levels = list(c("A", "B", "C", "", "", ""))), "Figure_2", 3.2)
+out(P[[1]] + P[[2]] + P[[3]] + rug() + rug() + rug() + plot_layout(ncol = 3, heights = c(1, .09)) + plot_annotation(tag_levels = list(c("A", "B", "C", "", "", "")), caption = sprintf("Marks: %d audited trials, loss for any reason at any time", nrow(a)), theme = theme(plot.caption = element_text(family = F, size = 7.5, hjust = .06, colour = "grey30"))), "Figure_2", 3.35)
 
 ## Figure 3: unequal stopping frequencies, with benefit, no effect and harm
 d <- read.csv("results/differential.csv"); d <- d[d$psi == 2 & d$stop == .20 & d$method %in% c("complete", "conventional"), ]

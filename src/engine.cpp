@@ -20,10 +20,10 @@ static inline double dtime(double E, double lp, double D, double psi, double k, 
   if (E <= cH*HD) return b*std::pow(E/cH, 1/k);
   return b*std::pow(HD + (E - cH*HD)/(cH*psi), 1/k); }
 
-struct Par { double pX,bX,bU,k,b,window,fmin,fmax,gX,gU,aX,aU,a0,lamT,lamC,psiT,psiC,bA; int nT,nC,nH,loseC; };
+struct Par { double pX,bX,bU,k,b,window,fmin,fmax,gX,gU,aX,aU,a0,lamT,lamC,psiT,psiC,bA,lag; int nT,nC,nH,loseC; };
 static Par rd(List p){ Par q;
 #define G(n) q.n = as<double>(p[#n]);
-  G(pX)G(bX)G(bU)G(k)G(b)G(window)G(fmin)G(fmax)G(gX)G(gU)G(aX)G(aU)G(a0)G(lamT)G(lamC)G(psiT)G(psiC)G(bA)
+  G(pX)G(bX)G(bU)G(k)G(b)G(window)G(fmin)G(fmax)G(gX)G(gU)G(aX)G(aU)G(a0)G(lamT)G(lamC)G(psiT)G(psiC)G(bA)G(lag)
   q.nT = as<int>(p["nT"]); q.nC = as<int>(p["nC"]); q.nH = as<int>(p["nH"]); q.loseC = as<int>(p["loseC"]); return q; }
 
 struct Sub { int A, X, disc, lost; double T, C, D, tf, t; int sf, s; };
@@ -34,7 +34,8 @@ static Sub gen(Rng &r, const Par &p, int A, bool lose){ Sub d; d.A = A;
   d.C = p.fmin + (p.fmax - p.fmin)*r.u(); double ul = r.u();
   d.tf = std::min(d.T, d.C); d.sf = d.T <= d.C; d.disc = d.D < d.tf;
   d.lost = lose && d.disc && (p.a0 >= 1e9 || ul < 1/(1 + std::exp(-(p.a0 + p.aX*d.X + p.aU*U))));
-  d.t = d.lost ? d.D : d.tf; d.s = d.lost ? 0 : d.sf; return d; }
+  if (d.lost && d.D + p.lag >= d.tf) d.lost = 0;             // lag = months of continued ascertainment after stopping
+  d.t = d.lost ? d.D + p.lag : d.tf; d.s = d.lost ? 0 : d.sf; return d; }
 
 // Weighted data: weight 1 until cut, w afterwards (cut = INF when no change).
 struct Obs { double t, cut, w, f; int s, A; };   // f = frequency (bootstrap) weight
@@ -159,7 +160,7 @@ NumericMatrix sim_impute(List par,int reps,double seed,NumericVector grid,int K=
 // Large-sample limits: complete and conventional survival summaries in one cohort (n draws)
 // [[Rcpp::export]]
 NumericVector limits(List par,int arm,double n,double seed,double tau=12){ Par p=rd(par); Rng g(mix(seed,0)); int N=(int)n; std::vector<Obs> a,b; a.reserve(N);b.reserve(N); double nd=0,nl=0,ne=0;
-  Par q=p; for(int i=0;i<N;i++){ Sub d=gen(g,q,arm,true); Obs o;o.A=1;o.f=1;o.cut=INF;o.w=1; o.t=d.T;o.s=1; a.push_back(o); o.t=(d.D<d.T&&d.lost)?d.D:d.T;o.s=!(d.D<d.T&&d.lost); b.push_back(o); nd+=d.disc;nl+=d.lost; ne+=d.lost&&d.D<tau; }
+  Par q=p; for(int i=0;i<N;i++){ Sub d=gen(g,q,arm,true); Obs o;o.A=1;o.f=1;o.cut=INF;o.w=1; o.t=d.T;o.s=1; a.push_back(o); o.t=(d.D+p.lag<d.T&&d.lost)?d.D+p.lag:d.T;o.s=!(d.D+p.lag<d.T&&d.lost); b.push_back(o); nd+=d.disc;nl+=d.lost; ne+=d.lost&&d.D+p.lag<tau; }
   double s,ss,m,r,rs,s2,m2,r2; km(a,1,tau,false,s,ss,m,r,rs); km(b,1,tau,false,s2,ss,m2,r2,rs);
   return NumericVector::create(_["s12"]=s,_["med"]=m,_["rmst"]=r,_["s12_c"]=s2,_["med_c"]=m2,_["rmst_c"]=r2,_["disc"]=nd/N,_["lost"]=nl/N); }
 

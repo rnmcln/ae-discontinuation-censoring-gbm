@@ -5,17 +5,17 @@ sourceCpp("src/engine.cpp", cacheDir = file.path(tempdir(), "cpp"))
 base_par <- list(pX = 0.4, bX = log(1.6), bU = 0.4, k = 1.3, b = 9, window = 12,
                  fmin = 12, fmax = 36, gX = log(1.5), gU = 0.5, aX = 0, aU = 0,
                  a0 = 1e9, lamT = 0, lamC = 0, psiT = 2, psiC = 2, bA = 0,
-                 nT = 60, nC = 180, nH = 0, loseC = 0)
+                 nT = 60, nC = 180, nH = 0, loseC = 0, lag = 0)
 MEDIAN_C <- 9; TAU <- 12; Z <- qnorm(0.975)
 
 ## Calibrate the Weibull scale (control median) and the discontinuation constants
 ## (12-month cumulative incidence, death as competing event) for each cohort.
-calibrate <- function(p, stopT, stopC = stopT, n = 4e5, seed = 11) {
+calibrate <- function(p, stopT, stopC = stopT, n = 4e5, seed = 11, med = MEDIAN_C) {
   root <- function(f, lo, hi) uniroot(f, log(c(lo, hi)), tol = 2e-4)$root
-  p$b <- MEDIAN_C; p$lamC <- if (stopC > 0) -log(1 - stopC) / 9 else 0
+  p$b <- med; p$lamC <- if (stopC > 0) -log(1 - stopC) / 9 else 0
   for (i in 1:8) {
     b_old <- p$b
-    p$b <- exp(root(function(l) med_cif(modifyList(p, list(b = exp(l))), n, seed, 0)[1] - MEDIAN_C, 3, 40))
+    p$b <- exp(root(function(l) med_cif(modifyList(p, list(b = exp(l))), n, seed, 0)[1] - med, 3, max(40, 3.5 * med)))
     if (stopC > 0) p$lamC <- exp(root(function(l) med_cif(modifyList(p, list(lamC = exp(l))), n, seed, 0)[2] - stopC, 1e-5, 2))
     if (abs(p$b - b_old) < 2e-3) break
   }

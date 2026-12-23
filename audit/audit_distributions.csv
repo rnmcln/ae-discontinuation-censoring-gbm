@@ -1,4 +1,6 @@
 quantity,trials,median,q1,q3,minimum,maximum,trials_at_or_above_10_percent,trials_at_or_above_20_percent
-"Complete regimen stopped for toxicity, % of cohort",27,4.35,1.18,8.51,0.0,33.33,5,2
-"Any toxicity-related stop, % of cohort",39,4.35,0.0,9.09,0.0,33.33,9,5
-"Vital status unknown, % of cohort",24,2.86,0.0,5.42,0.0,23.21,2,1
+"Complete regimen stopped for toxicity, % of cohort",41,4.35,1.25,9.09,0.0,33.33,7,3
+"Any toxicity-related stop, % of cohort",56,5.13,0.94,10.24,0.0,33.33,14,7
+"Vital status unknown, % of cohort: explicit or inferred",42,0.0,0.0,4.09,0.0,23.21,2,1
+"Vital status unknown, % of cohort: explicit",24,0.0,0.0,2.96,0.0,7.69,0,0
+"Vital status unknown, % of cohort: explicit or inferred, without loss known to be after 12 months",42,0.0,0.0,3.37,0.0,23.21,2,1

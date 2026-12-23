@@ -1,0 +1,4 @@
+status_class,trials,patients,trials_with_loss,status_unknown_n,lost_before_treatment,lost_first_12_months,lost_after_12_months,lost_time_unknown
+Explicit,24,1016,7,19,3,0,4,12
+Inferred,18,847,8,44,0,1,0,43
+All,42,1863,15,63,3,1,4,55

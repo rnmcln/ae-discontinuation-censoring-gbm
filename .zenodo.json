@@ -1,7 +1,7 @@
 {
   "title": "Incomplete survival follow-up after treatment discontinuation in glioblastoma trials: simulation code and audit data",
   "upload_type": "software",
-  "description": "Code, scenario definitions and aggregate results for a simulation study of incomplete survival follow-up after treatment discontinuation in glioblastoma trials with external controls or 12-month survival benchmarks, with trial-level data from an audit of 80 phase II high-grade glioma trials (published reports, ClinicalTrials.gov records and 20 posted protocols).",
+  "description": "Code, scenario definitions and aggregate results for a simulation study of incomplete survival follow-up after treatment discontinuation in glioblastoma trials with external controls or 12-month survival benchmarks, with trial-level data from an audit of 116 phase II high-grade glioma trials (published reports, ClinicalTrials.gov records and 28 posted protocols).",
   "creators": [
     {
       "name": "Lawson McLean, Aaron",
